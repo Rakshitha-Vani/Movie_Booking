@@ -1,0 +1,254 @@
+// filepath: c:\Users\Ain\Desktop\vanirepos\Movie_Booking\Movie_Booking\src\components\SeatSelection.css
+.seat-selection {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #e94560;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.back-btn:hover {
+  color: #ff6b6b;
+}
+
+.movie-details-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: linear-gradient(145deg, #1a1a2e 0%, #16213e 100%);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.movie-thumb {
+  width: 80px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.movie-info-header h2 {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.movie-info-header p {
+  color: #aaa;
+}
+
+.showtime-selection {
+  margin-bottom: 2rem;
+}
+
+.showtime-selection h3 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.showtime-options {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.showtime-btn {
+  padding: 0.8rem 1.5rem;
+  background: rgba(233, 69, 96, 0.1);
+  border: 2px solid #e94560;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.showtime-btn:hover,
+.showtime-btn.active {
+  background: #e94560;
+}
+
+.screen {
+  text-align: center;
+  margin: 2rem 0;
+  position: relative;
+}
+
+.screen-curve {
+  width: 100%;
+  height: 60px;
+  background: linear-gradient(180deg, rgba(233, 69, 96, 0.3) 0%, transparent 100%);
+  border-radius: 50% 50% 0 0;
+  margin-bottom: 0.5rem;
+}
+
+.screen-label {
+  color: #aaa;
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+}
+
+.seats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 2rem 0;
+  overflow-x: auto;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.row-label {
+  color: #aaa;
+  width: 20px;
+  font-size: 0.8rem;
+}
+
+.seat {
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 8px 8px 12px 12px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.seat.available {
+  background: rgba(255, 255, 255, 0.1);
+  color: #aaa;
+}
+
+.seat.available:hover {
+  background: rgba(233, 69, 96, 0.3);
+}
+
+.seat.selected {
+  background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+  color: #fff;
+}
+
+.seat.occupied {
+  background: #333;
+  color: #555;
+  cursor: not-allowed;
+}
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #aaa;
+}
+
+.legend-seat {
+  width: 25px;
+  height: 25px;
+  border-radius: 6px 6px 10px 10px;
+}
+
+.legend-seat.available {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.legend-seat.selected {
+  background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+}
+
+.legend-seat.occupied {
+  background: #333;
+}
+
+.booking-summary {
+  background: linear-gradient(145deg, #1a1a2e 0%, #16213e 100%);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  color: #aaa;
+  margin-bottom: 0.8rem;
+}
+
+.summary-row.total {
+  color: #e94560;
+  font-size: 1.3rem;
+  font-weight: 700;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.proceed-btn {
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.proceed-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(233, 69, 96, 0.4);
+}
+
+.proceed-btn:disabled {
+  background: #333;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+  .movie-details-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .seat {
+    width: 28px;
+    height: 28px;
+    font-size: 0.65rem;
+  }
+
+  .showtime-options {
+    justify-content: center;
+  }
+
+  .showtime-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+}

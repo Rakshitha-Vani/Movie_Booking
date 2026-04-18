@@ -1,0 +1,118 @@
+// filepath: c:\Users\Ain\Desktop\vanirepos\Movie_Booking\Movie_Booking\src\components\MovieCard.css
+.movie-card {
+  background: linear-gradient(145deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.movie-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(233, 69, 96, 0.2);
+}
+
+.movie-image {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+}
+
+.movie-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover .movie-image img {
+  transform: scale(1.1);
+}
+
+.movie-rating {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #ffd700;
+  font-weight: 600;
+}
+
+.movie-genre {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.movie-info {
+  padding: 1.5rem;
+}
+
+.movie-title {
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.movie-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.movie-price {
+  font-size: 1.3rem;
+  color: #e94560;
+  font-weight: 700;
+}
+
+.movie-showtimes {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.book-btn {
+  width: 100%;
+  padding: 0.8rem;
+  background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  background: linear-gradient(135deg, #ff6b6b 0%, #e94560 100%);
+  transform: scale(1.02);
+}
+
+@media (max-width: 480px) {
+  .movie-image {
+    height: 250px;
+  }
+
+  .movie-title {
+    font-size: 1rem;
+  }
+
+  .movie-price {
+    font-size: 1.1rem;
+  }
+}

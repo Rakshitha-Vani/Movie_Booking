@@ -1,0 +1,174 @@
+// filepath: c:\Users\Ain\Desktop\vanirepos\Movie_Booking\Movie_Booking\src\components\Success.css
+.success {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.success-content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.success-icon {
+  font-size: 5rem;
+  margin-bottom: 1.5rem;
+  animation: bounce 1s ease infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.success-content h2 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.success-content > p {
+  color: #aaa;
+  margin-bottom: 2rem;
+}
+
+.ticket {
+  background: linear-gradient(145deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.ticket::before,
+.ticket::after {
+  content: '';
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: #0f0f1a;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.ticket::before {
+  left: -15px;
+}
+
+.ticket::after {
+  right: -15px;
+}
+
+.ticket-header {
+  background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+  padding: 1rem;
+}
+
+.ticket-logo {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.ticket-body {
+  padding: 1.5rem;
+}
+
+.ticket-body h3 {
+  color: #fff;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.ticket-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.ticket-details p {
+  color: #aaa;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ticket-price {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 1rem;
+  border-top: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.ticket-price span:first-child {
+  color: #aaa;
+}
+
+.ticket-price .price {
+  color: #e94560;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.ticket-footer {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+}
+
+.ticket-footer p {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.success-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-home,
+.btn-bookings {
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-home {
+  background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+  border: none;
+  color: #fff;
+}
+
+.btn-home:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(233, 69, 96, 0.4);
+}
+
+.btn-bookings {
+  background: transparent;
+  border: 2px solid #e94560;
+  color: #fff;
+}
+
+.btn-bookings:hover {
+  background: #e94560;
+}
+
+@media (max-width: 480px) {
+  .success-actions {
+    flex-direction: column;
+  }
+
+  .btn-home,
+  .btn-bookings {
+    width: 100%;
+  }
+}
